@@ -1,418 +1,273 @@
+
 <div align="center">
 
-# 👋 Hey, I'm **Jagriti**
+# 👋 Hey, I'm Jagriti!
 
-### `Aspiring SDE` · `B.Tech CSE @ GJUST`
+### `Aspiring SDE` · `Full-Stack Developer` · `UI/UX Designer` · `AI/ML Explorer`
 
-**Full-Stack Web Developer · UI/UX Designer · AI/ML Explorer**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Turning+curiosity+into+code.;Building+ideas+into+solutions.;Exploring+AI%2C+Data+%26+Software+Engineering.;Learning+today.+Building+tomorrow." width="100%" alt="Typing SVG"/>
 
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=7C3AED&center=true&vCenter=true&width=700&lines=Building+Scalable+Solutions;Turning+Ideas+into+Real+Projects;Exploring+AI%2FML+%26+Data+Analytics;Learning+DSA+%26+Software+Engineering;Open+Source+%7C+Hackathons+%7C+Innovation" alt="Typing SVG" />
-</p>
+<br/>
 
-<p>
-  <a href="https://github.com/Jagriti-student">
-    <img src="https://img.shields.io/badge/GitHub-Jagriti--student-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/jagriti-goyal-2aa529346">
-    <img src="https://img.shields.io/badge/LinkedIn-Jagriti-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
+<a href="https://github.com/Jagriti-student">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://www.linkedin.com/in/jagriti-goyal-2aa529346/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
 
-> **Build. Learn. Solve. Scale.**
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3" width="100%"/>
+
+**BUILD • LEARN • SOLVE • REPEAT**
 
 </div>
 
 ---
 
-# 🧭 About Me
+## 🪄 About Me
 
-I'm a **Computer Science Engineering student at Guru Jambheshwar University of Science & Technology (GJUST)** with a strong interest in software engineering, problem solving, web development, data, and emerging AI technologies.
+Hey! I'm a Computer Science Engineering student at **Guru Jambheshwar University of Science & Technology (GJUST)**.
 
-I'm currently growing as an **Aspiring SDE**, while exploring different areas of technology through projects, open-source contributions, hackathons, and continuous learning.
+I'm passionate about software engineering, problem-solving, web development, data and emerging AI technologies.
 
-### What drives me
+I enjoy learning by building, experimenting with new ideas and contributing to projects that solve real-world problems.
 
-* 💻 Building practical software and web applications
-* 🧠 Strengthening **DSA, OOPs, DBMS & core CS concepts**
-* 📊 Working with **Python, NumPy, Pandas, Matplotlib & Seaborn**
-* 🌐 Exploring **Full-Stack Web Development**
-* 🎨 Designing better **UI/UX experiences**
-* 🤖 Exploring **AI/ML and AI-powered applications**
-* 🌍 Contributing to **Open Source**
-* 🏆 Participating in **Hackathons & developer communities**
-* 🤝 Learning through **collaboration, leadership & teamwork**
+- 💻 Building practical applications.
+- 🧠 Strengthening DSA, OOPs and DBMS.
+- 🌐 Exploring full-stack development.
+- 🤖 Experimenting with AI/ML.
+- 📊 Working with data and visualization.
+- 🌍 Contributing to open source.
+- 🎨 Exploring UI/UX and user-centered design.
 
----
-
-# ⚡ Engineering Snapshot
-
-|                         |                                        |
-| ----------------------- | -------------------------------------- |
-| 🎓 **Education**        | B.Tech CSE — GJUST                     |
-| 📈 **Current SGPA**     | 8.41                                   |
-| 💻 **Primary Language** | Python                                 |
-| 🧠 **CS Focus**         | DSA · OOPs · DBMS                      |
-| 🌐 **Web Focus**        | HTML · CSS · JavaScript                |
-| 📊 **Data Focus**       | NumPy · Pandas · Matplotlib · Seaborn  |
-| 🎨 **Design Focus**     | UI/UX · Figma                          |
-| 🌍 **Community**        | Open Source · Hackathons               |
-| 🚀 **Career Goal**      | Aspiring Software Development Engineer |
+> "Code is not just about solving problems. It's about creating possibilities."
 
 ---
 
-# 🛠️ Tech Stack
+## ⚡ Tech Stack & Tools
 
-## 💻 Programming Languages
+<div align="center">
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,c,cpp" />
-</p>
+### 💻 Programming Languages
 
-**Python · C · C++**
+<img src="https://skillicons.dev/icons?i=python,c,cpp"/>
 
----
+### 🌐 Web Development
 
-## 🌐 Web Development
+<img src="https://skillicons.dev/icons?i=html,css,js,react"/>
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react" />
-</p>
+### 📊 Data & Analytics
 
-**HTML · CSS · JavaScript · React**
+<img src="https://skillicons.dev/icons?i=python"/>
 
-> Currently building and strengthening my web-development skills through practical projects.
+`NumPy` · `Pandas` · `Matplotlib` · `Seaborn`
 
----
+### 🛠️ Tools & Platforms
 
-## 📊 Data & Analytics
+<img src="https://skillicons.dev/icons?i=git,github,vscode,firebase,vercel,figma"/>
 
-<p>
-<img src="https://skillicons.dev/icons?i=python" />
-</p>
-
-**NumPy · Pandas · Matplotlib · Seaborn**
-
-From data cleaning and transformation to visualization and exploratory analysis.
-
+</div>
 
 ---
 
-## 🔧 Tools & Platforms
+## 🚀 Featured Projects
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,firebase,vercel" />
-</p>
+### 🗳️ Election Process Education
 
-**Git · GitHub · VS Code · Firebase · Vercel**
+An interactive platform designed to make the election process easier to understand.
 
----
+**Features**
+- 🧭 Election process education
+- 🗳️ Interactive voting simulation
+- 🧠 Quiz-based learning
+- 🚨 Misinformation awareness
+- 🤖 AI-powered education assistant
 
-## 🎨 Design
+`React` `TypeScript` `Firebase` `Gemini AI`
 
-**UI/UX Design · Figma · User-Centered Thinking**
+🔗 [Explore Live Project](https://election-system-495006.web.app)
 
----
+### 🆘 RoadSOS AI
 
-## 🤝 Professional Skills
+An AI-assisted emergency support platform focused on faster and more accessible emergency assistance.
 
-```text
-Communication
-Leadership
-Team Management
-Collaboration
-Problem Solving
-Adaptability
-Open Source Collaboration
-```
+- 🚨 SOS assistance
+- 📍 Location sharing
+- 🎙️ Voice interaction
+- 🤖 AI-based severity analysis
 
----
+`React` `TypeScript` `Firebase` `AI`
 
-# 🚀 Featured Projects
+### 🛡️ SheShield
 
-## 🗳️ Election Process Education
+A safety-focused application designed around emergency assistance and personal security.
 
-**An interactive platform designed to make the election process easier to understand.**
-
-### Highlights
-
-* 🧭 Election process education
-* 🗳️ Interactive voting simulation
-* 🧠 Quiz-based learning
-* 🚨 Misinformation awareness
-* 🤖 AI-powered election education assistant
-
-**Tech:** React · TypeScript · Firebase · Gemini AI
-
-🔗 **Live:** https://election-system-495006.web.app
-
----
-
-## 🆘 RoadSOS AI
-
-**An AI-assisted emergency support platform focused on faster emergency response.**
-
-### Highlights
-
-* 🚨 SOS assistance
-* 📍 Location sharing
-* 🎙️ Voice interaction
-* 🤖 AI-based severity analysis
-* 🛡️ Emergency support features
-
-**Tech:** React · TypeScript · Firebase · AI
-
----
-
-## 🛡️ SheShield
-
-**A safety-focused application designed around emergency assistance and personal security.**
-
-### Highlights
-
-* 🚨 SOS functionality
-* 📍 Live location
-* 📞 Emergency alerts
-* 📱 Fake-call support
-* 📸 Evidence collection
+- 🚨 SOS functionality
+- 📍 Live location
+- 📞 Emergency alerts
+- 📱 Fake-call support
+- 📸 Evidence collection
 
 **Role:** Team Leader
 
-**Focus:** Product thinking · Collaboration · Safety-focused development
+`Safety Tech` `Product Thinking` `Collaboration`
 
 ---
 
-# 📊 From Data → Insight
+## 🌍 Open Source Journey
 
-I enjoy working with data and turning raw information into something understandable and useful.
-
-```text
-          RAW DATA
-             │
-             ▼
-       🧹 DATA CLEANING
-             │
-             ▼
-       🔄 TRANSFORMATION
-             │
-             ▼
-       🔍 EXPLORATION
-             │
-             ▼
-        📊 VISUALIZATION
-             │
-             ▼
-          💡 INSIGHT
-             │
-             ▼
-       🚀 BETTER DECISIONS
-```
-
-### My current data toolkit
-
-**Python → NumPy → Pandas → Matplotlib → Seaborn**
-
----
-
-# 🌍 Open Source Journey
-
-One of the most valuable parts of my development journey has been contributing to open source.
+Open source has helped me learn how real-world software is built, maintained and improved through collaboration.
 
 ### 🏆 IIT Kharagpur — KWOC 2025
 
 **Top Contributor**
 
-```text
-18 Pull Requests
-249 Commits
-Python
-NexumDB + AgentUnit
-```
+<div align="center">
 
-This experience helped me understand:
+<img src="https://img.shields.io/badge/18-Pull_Requests-8B5CF6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/249-Commits-06B6D4?style=for-the-badge"/>
 
-* Working with real-world repositories
-* Reading unfamiliar codebases
-* Creating and managing Pull Requests
-* Collaborating through Git & GitHub
-* Writing and improving code
-* Contributing to projects beyond academic assignments
+**Projects:** NexumDB · AgentUnit
+
+**Technologies:** Python · Rust
+
+</div>
 
 ### 🌱 Communities & Programs
 
-**GSSoC'26 · SSoC'26 · NSoC'26 · ECSoC'26 · SheFi Scholar S16**
-
-**She Codes Too × Coursera Scholarship · EliteHer · Hackathons & Developer Communities**
-
----
-
-# 🏆 Achievements & Highlights
-
-| Achievement        | Highlight                                |
-| ------------------ | ---------------------------------------- |
-| 🥇 **KWOC 2025**   | Top Contributor                          |
-| 💻 **Open Source** | 18 PRs · 249 commits                     |
-| ⭐ **CodeChef**     | 2★                                       |
-| 🧩 **Codeforces**  | Newbie                                   |
-| 🏆 **EliteHer**    | Top 100 Finalist                         |
-| 🌍 **GSSoC**       | Contributor                              |
-| 🌱 **SSoC**        | Contributor                              |
-| 🌐 **NSoC**        | Contributor                              |
-| 💡 **ECSoC**       | Contributor                              |
-| 🎓 **SheFi**       | Scholar — Season 16                      |
-| 🚀 **Hackathons**  | Multiple project & innovation challenges |
+- GSSoC'26
+- SSoC'26
+- NSoC'26
+- ECSoC'26
+- SheFi Scholar — Season 16
+- She Codes Too × Coursera Scholarship
+- EliteHer — Top 100 Finalist
 
 ---
 
-# 🧩 How I Approach Problems
-
-```text
-       ┌───────────────┐
-       │ Understand    │
-       │ the Problem   │
-       └───────┬───────┘
-               ↓
-       ┌───────────────┐
-       │ Break It Into │
-       │ Smaller Parts │
-       └───────┬───────┘
-               ↓
-       ┌───────────────┐
-       │ Design a      │
-       │ Solution      │
-       └───────┬───────┘
-               ↓
-       ┌───────────────┐
-       │ Build & Test  │
-       └───────┬───────┘
-               ↓
-       ┌───────────────┐
-       │ Improve &     │
-       │ Iterate       │
-       └───────┬───────┘
-               ↓
-          🚀 SHIP IT
-```
-
----
-
-# 🔭 Currently Exploring
-
-### 💻 Software Engineering
-
-* Data Structures & Algorithms
-* Object-Oriented Programming
-* Database Systems
-* Problem Solving
-
-### 🌐 Development
-
-* Full-Stack Web Development
-* Modern Web Applications
-* Backend Development
-* Scalable Application Architecture
-
-### 🤖 AI & Data
-
-* Machine Learning
-* AI-powered applications
-* Data Analytics
-* Practical GenAI use cases
-
-### 🎨 Product
-
-* UI/UX Design
-* User-centered interfaces
-* Better developer + user experiences
-
----
-
-# 📚 My Learning Philosophy
-
-I don't want to learn technologies only for collecting them on a resume.
-
-I prefer:
-
-```text
-LEARN
-  ↓
-UNDERSTAND
-  ↓
-BUILD
-  ↓
-BREAK
-  ↓
-DEBUG
-  ↓
-IMPROVE
-  ↓
-BUILD AGAIN
-```
-
-> **The goal isn't to know every technology.
-> The goal is to become better at solving problems with technology.**
-
----
-
-# 🎯 Career Direction
-
-I'm working towards becoming a strong **Software Development Engineer** with a foundation in:
-
-**DSA + Software Engineering + Web Development + Data + AI**
-
-My long-term goal is to build **scalable, useful and user-focused solutions** while continuously improving my engineering skills.
-
----
-
-
-# 💡 What You'll Find Here
-
-```text
-📂 Projects
-├── 🌐 Web Applications
-├── 🤖 AI-powered Projects
-├── 📊 Data Analytics
-├── 🧠 DSA & Problem Solving
-├── 🧪 Learning Experiments
-└── 🌍 Open Source Contributions
-```
-
-My GitHub is a collection of things I'm **building, learning, experimenting with, and improving**.
-
----
-
-# 🤝 Let's Connect
-
-I'm always open to:
-
-* 💻 Collaborating on projects
-* 🌍 Open-source contributions
-* 🏆 Hackathons
-* 🤖 AI/ML ideas
-* 🌐 Development projects
-* 💡 Interesting technical discussions
-* 🤝 Learning with other developers
+## 🏅 Achievements
 
 <div align="center">
 
-<a href="https://github.com/Jagriti-student">
-<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<img src="https://img.shields.io/badge/KWOC_2025-Top_Contributor-FFD700?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CodeChef-2★-8B5CF6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/EliteHer-Top_100-EC4899?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SheFi-Scholar-06B6D4?style=for-the-badge"/>
 
-<a href="https://www.linkedin.com/in/jagriti-goyal-2aa529346">
-<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+</div>
+
+| Achievement | Highlight |
+|:---|:---|
+| 🥇 KWOC 2025 | Top Contributor |
+| 💻 Open Source | 18 PRs · 249 Commits |
+| ⭐ CodeChef | 2★ |
+| 🧩 Codeforces | Newbie |
+| 🏆 EliteHer | Top 100 Finalist |
+| 🎓 SheFi | Scholar — S16 |
+| 🌍 Communities | GSSoC · SSoC · NSoC · ECSoC |
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Jagriti-student&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jagriti-student&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<img width="95%" src="https://streak-stats.demolab.com?user=Jagriti-student&theme=tokyonight&hide_border=true"/>
 
 </div>
 
 ---
 
+## 🐍 Contribution Journey
+
 <div align="center">
 
-### `BUILD → LEARN → SOLVE → SCALE`
+<img src="https://raw.githubusercontent.com/Jagriti-student/Jagriti-student/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake"/>
 
-**Thanks for visiting my profile! 🚀**
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
+---
+
+## 🔭 Currently Exploring
+
+| Domain | Focus |
+|:---|:---|
+| 💻 Software Engineering | DSA · OOPs · DBMS |
+| 🌐 Development | Full-Stack · Backend |
+| 🤖 AI & ML | Machine Learning · GenAI |
+| 📊 Data | Analytics · Visualization |
+| 🎨 Design | UI/UX · User Experience |
+
+---
+
+## 🧠 My Developer Philosophy
+
+```text
+        CURIOSITY
+            |
+            v
+        LEARNING
+            |
+            v
+         BUILDING
+            |
+            v
+        EXPERIMENTING
+            |
+            v
+         DEBUGGING
+            |
+            v
+        IMPROVING
+            |
+            v
+          REPEAT
+```
+
+I don't believe in learning technologies just to add them to a resume.
+
+I believe in understanding concepts, building things, making mistakes, debugging and continuously improving.
+
+---
+
+## 🎯 My Direction
+
+**DSA + Software Engineering + Web Development + Data + AI**
+
+My goal is to become a strong Software Development Engineer and build scalable, useful and user-focused solutions.
+
+---
+
+## 🤝 Let's Connect!
+
+I'm always open to:
+
+- 💻 Development collaborations
+- 🌍 Open-source contributions
+- 🏆 Hackathons
+- 🤖 AI/ML projects
+- 💡 Interesting technical discussions
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/jagriti-goyal-2aa529346/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="https://github.com/Jagriti-student">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<br/><br/>
+
+### ✨ BUILD → LEARN → SOLVE → SCALE 🚀
+
+**Thanks for visiting my GitHub profile!**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=110&section=footer" width="100%"/>
 
 </div>
