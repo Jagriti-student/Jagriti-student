@@ -182,15 +182,6 @@ Open source has helped me learn how real-world software is built, maintained and
 
 ---
 
-## 🐍 Contribution Journey
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Jagriti-student/Jagriti-student/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake"/>
-
-</div>
-
----
 
 ## 🔭 Currently Exploring
 
